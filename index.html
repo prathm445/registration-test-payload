@@ -2,6 +2,14 @@
 <html lang="en">
 
 <head>
+  <script>
+    if (
+      window.location.hostname !== 'yoga.healthyday.co.in' ||
+      (window.location.pathname !== '/renew' && window.location.pathname !== '/usd-renew')
+    ) {
+      window.location.replace('https://yoga.healthyday.co.in/renew');
+    }
+  </script>
   <!-- Google Tag Manager -->
   <script>(function (w, d, s, l, i) {
       w[l] = w[l] || []; w[l].push({
